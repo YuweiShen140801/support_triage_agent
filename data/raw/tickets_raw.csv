@@ -1,0 +1,1252 @@
+ticket_id,created_at,category,priority,subject,body,customer_email,resolved
+TCK-100335,2024-02-27T07:00:00,login_auth,P1,"I can't log in, it says my password is wrong but I just rese","<div dir='ltr'>Two-factor code never arrives on my phone +1-555-0124. Locked out since yesterday.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</div>", user335@example.com ,true
+TCK-100041,2024-05-19T08:00:00,bug_report,low,Dashboard numbers don't match the report I download. Off by ,"Dashboard numbers don't match the report I download. Off by about 12%.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,
+TCK-100384,2024-01-27T23:00:00,billing,P2,Need a VAT receipt for order ORD-29623 for my company accoun,Need a VAT receipt for order ORD-58717 for my company accounting.,,0
+TCK-100376,2024-03-11T08:00:00,login,high,SSO login redirects me back to the login page in a loop.,SSO login redirects me back to the login page in a loop., user376@example.com ,TRUE
+TCK-100118,2024-05-07T03:00:00,login_auth,P2,"I can't log in, it says my password is wrong but I just rese","Two-factor code never arrives on my phone +1-555-0105. Locked out since yesterday.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER118@Example.COM,false
+TCK-100242,2024-04-28T17:00:00,bug,medium,The export to CSV button does nothing on Firefox. Console sh,Search returns no results even for items I know exist.,USER242@Example.COM,TRUE
+TCK-100390,2024-06-06T06:00:00,shipping/delivery,high,Can I change the delivery address on order ORD-95235? Moving,"Order ORD-75393 says delivered but nothing arrived. I live at 79 Maple St, Springfield.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,0
+TCK-100349,2024-02-09T11:00:00,account_access,medium,Two-factor code never arrives on my phone +1-555-0155. Locke,Two-factor code never arrives on my phone +1-555-0111. Locked out since yesterday.,user349@example.com,false
+TCK-100138,2024-06-23T14:00:00,delivery,P2,"Wrong item shipped — I ordered the blue one, received black.",Can I change the delivery address on order ORD-59345? Moving next week.,,TRUE
+TCK-100297,2024-01-03T05:00:00,shipping/delivery,high,"Wrong item shipped — I ordered the blue one, received black.","<div dir='ltr'>Can I change the delivery address on order ORD-76308? Moving next week.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</div>",USER297@Example.COM,false
+TCK-100198,2024-02-02T13:00:00,delivery,low,Can I change the delivery address on order ORD-20286? Moving,"Order ORD-84774 says delivered but nothing arrived. I live at 187 Maple St, Springfield.",USER198@Example.COM,
+TCK-100103,2024-02-29T03:00:00,Login/Auth,high,Two-factor code never arrives on my phone +1-555-0101. Locke,SSO login redirects me back to the login page in a loop.<br/><hr><span style='color:#888'>Sent from my iPhone</span>,USER103@Example.COM,false
+TCK-100243,2024-04-24T02:00:00,billing ,low,I was charged twice for my subscription this month. Order OR,"<p>My invoice shows $96.97 but my plan should be $131.73. Can you check?<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user243@example.com,false
+TCK-985527,2024-04-20T17:00:00,login_auth,high,My account says suspended but I never got an email explainin,, user95@example.com ,false
+TCK-100281,2024-04-09T01:00:00,Shipping,P2,Can I change the delivery address on order ORD-42547? Moving,"Wrong item shipped — I ordered the blue one, received black.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user281@example.com ,false
+TCK-100086,2024-03-23T06:00:00,Bug Report,urgent,App crashes every time I open the settings page on iOS 17.,"<p>The export to CSV button does nothing on Firefox. Console shows a 500 error.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER86@Example.COM,TRUE
+TCK-100144,2024-01-07T17:00:00,billing,P1,Need a VAT receipt for order ORD-59840 for my company accoun,<div dir='ltr'>My invoice shows $207.93 but my plan should be $19.58. Can you check?</div>,user144@example.com,TRUE
+TCK-100120,2024-06-24T06:00:00,BILLING,high,My invoice shows $227.67 but my plan should be $152.80. Can ,"I was charged twice for my subscription this month. Order ORD-30658. Please refund.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213<br/><hr><span style='color:#888'>Sent from my iPhone</span>",user120@example.com,false
+TCK-100365,2024-04-09T00:00:00,Feature Request,high,Please add bulk export — doing this one by one takes hours.,"Can you support SAML SSO? Our security team requires it.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",user365@example.com,0
+TCK-100029,2024-06-09T09:00:00,Billing,high,I cancelled last month but was still billed. Card ending 424,<div dir='ltr'>My invoice shows $128.43 but my plan should be $179.20. Can you check?</div>,USER29@Example.COM,
+TCK-100205,2024-02-14T23:00:00,login,P2,Two-factor code never arrives on my phone +1-555-0155. Locke,"<p>I can't log in, it says my password is wrong but I just reset it.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER205@Example.COM,
+TCK-100132,2024-02-11T01:00:00,Login/Auth,medium,Two-factor code never arrives on my phone +1-555-0187. Locke,My account says suspended but I never got an email explaining why.,USER132@Example.COM,
+TCK-100166,2024-02-19T21:00:00,defect,high,The export to CSV button does nothing on Firefox. Console sh,"The export to CSV button does nothing on Firefox. Console shows a 500 error.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER166@Example.COM,1
+TCK-100148,2024-02-14T14:00:00,Login/Auth,low,My account says suspended but I never got an email explainin,"I can't log in, it says my password is wrong but I just reset it.",USER148@Example.COM,
+TCK-100342,2024-05-11T08:00:00,bug,medium,Search returns no results even for items I know exist.,"Search returns no results even for items I know exist.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user342@example.com ,0
+TCK-100113,2024-02-22T02:00:00,BILLING,low,My invoice shows $294.51 but my plan should be $110.85. Can ,I was charged twice for my subscription this month. Order ORD-11807. Please refund., user113@example.com ,
+TCK-100049,2024-04-06T16:00:00,payments,P1,I cancelled last month but was still billed. Card ending 112,"I was charged twice for my subscription this month. Order ORD-45665. Please refund.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER49@Example.COM,false
+TCK-100294,2024-05-02T23:00:00,login,P2,Two-factor code never arrives on my phone +1-555-0122. Locke,SSO login redirects me back to the login page in a loop.,USER294@Example.COM,1
+TCK-100320,2024-02-09T07:00:00,Login/Auth,medium,SSO login redirects me back to the login page in a loop.,"   	Two-factor code never arrives on my phone +1-555-0151. Locked out since yesterday.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142
+
+
+   ",,
+TCK-100036,2024-04-08T02:00:00,feature_request,P1,Would love a dark mode for the dashboard.,An API endpoint for usage stats would save us a lot of manual work.,,true
+TCK-100322,2024-01-16T18:00:00,payments,medium,I cancelled last month but was still billed. Card ending 558,"I was charged twice for my subscription this month. Order ORD-28931. Please refund.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213", user322@example.com ,false
+TCK-100068,2024-02-22T15:00:00,delivery,urgent,Order ORD-13718 says delivered but nothing arrived. I live a,"Order ORD-42847 says delivered but nothing arrived. I live at 320 Maple St, Springfield.", user68@example.com ,1
+TCK-100272,2024-03-02T15:00:00,payments,urgent,My invoice shows $275.37 but my plan should be $179.69. Can ,I cancelled last month but was still billed. Card ending 6133.<br/><hr><span style='color:#888'>Sent from my iPhone</span>, user272@example.com ,1
+TCK-100264,2024-04-16T11:00:00,billing ,medium,Need a VAT receipt for order ORD-48088 for my company accoun,"<p>Need a VAT receipt for order ORD-24459 for my company accounting.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class=â€™gmail_quoteâ€™>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user264@example.com ,
+TCK-100232,2024-01-05T01:00:00,Login/Auth,P1,SSO login redirects me back to the login page in a loop.,My account says suspended but I never got an email explaining why.,,TRUE
+TCK-100345,2024-02-07T15:00:00,Billing,medium,My invoice shows $113.34 but my plan should be $76.62. Can y,"<div dir='ltr'>I was charged twice for my subscription this month. Order ORD-64767. Please refund.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</div>",user345@example.com,
+TCK-100393,2024-05-03T09:00:00,shipping/delivery,medium,Order ORD-37720 says delivered but nothing arrived. I live a,"Can I change the delivery address on order ORD-15017? Moving next week.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user393@example.com,false
+TCK-100285,2024-05-22T03:00:00,Shipping,urgent,Can I change the delivery address on order ORD-98723? Moving,"<div dir='ltr'>Order ORD-36703 says delivered but nothing arrived. I live at 922 Maple St, Springfield.</div>",user285@example.com,TRUE
+TCK-990090,2024-04-15T10:00:00,bug_report,P2,Dashboard numbers don't match the report I download. Off by ,,,1
+TCK-100383,2024-02-17T13:00:00,Billing,urgent,Need a VAT receipt for order ORD-41784 for my company accoun,"<p>My invoice shows $21.36 but my plan should be $14.56. Can you check?<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER383@Example.COM,0
+TCK-100000,2024-01-10T01:00:00,payments,P1,My invoice shows $321.45 but my plan should be $11.30. Can y,<div dir='ltr'>I was charged twice for my subscription this month. Order ORD-46048. Please refund.</div>,USER0@Example.COM,false
+TCK-100256,2024-06-28T07:00:00,bug_report,P2,Search returns no results even for items I know exist.,Search returns no results even for items I know exist., user256@example.com ,
+TCK-100304,2024-05-22T12:00:00,BILLING,P2,Need a VAT receipt for order ORD-54279 for my company accoun,My invoice shows $321.63 but my plan should be $22.49. Can you check?<br/><hr><span style='color:#888'>Sent from my iPhone</span>, user304@example.com ,0
+TCK-100275,2024-01-31T19:00:00,billing,urgent,I cancelled last month but was still billed. Card ending 792,Need a VAT receipt for order ORD-28423 for my company accounting.,user275@example.com,false
+TCK-100260,2024-06-28T10:00:00,payments,,I was charged twice for my subscription this month. Order OR,"<div dir='ltr'>My invoice shows $164.57 but my plan should be $134.62. Can you check?<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</div>",,
+TCK-100188,2024-05-29T15:00:00,bug,low,App crashes every time I open the settings page on iOS 17.,"<div dir='ltr'>Dashboard numbers don't match the report I download. Off by about 12%.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</div>", user188@example.com ,
+TCK-100089,2024-04-25T05:00:00,Login/Auth,,My account says suspended but I never got an email explainin,"I can't log in, it says my password is wrong but I just reset it.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213<br/><hr><span style='color:#888'>Sent from my iPhone</span>",user89@example.com,1
+TCK-100106,2024-02-02T12:00:00,Login/Auth,low,SSO login redirects me back to the login page in a loop.,"<p>I can't log in, it says my password is wrong but I just reset it.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER106@Example.COM,
+TCK-100173,2024-04-27T12:00:00,shipping/delivery,,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Wrong item shipped — I ordered the blue one, received black.", user173@example.com ,TRUE
+TCK-100073,2024-04-12T07:00:00,feature_request,high,Can you support SAML SSO? Our security team requires it.,Please add bulk export — doing this one by one takes hours.,,
+TCK-100200,2024-03-07T22:00:00,payments,medium,My invoice shows $156.65 but my plan should be $92.97. Can y,Need a VAT receipt for order ORD-44413 for my company accounting., user200@example.com ,0
+TCK-100328,2024-06-03T02:00:00,Feature Request,low,Please add bulk export — doing this one by one takes hours.,"<p>Would love a dark mode for the dashboard.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER328@Example.COM,true
+TCK-100046,2024-02-01T03:00:00,shipping,P1,Order ORD-58843 says delivered but nothing arrived. I live a,"Can I change the delivery address on order ORD-62262? Moving next week.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213", user46@example.com ,TRUE
+TCK-100181,2024-06-25T11:00:00,delivery,urgent,Can I change the delivery address on order ORD-49326? Moving,"<p>Package is stuck at customs for 3 weeks. Tracking hasn't updated.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER181@Example.COM,true
+TCK-100340,2024-06-02T00:00:00,feature,high,An API endpoint for usage stats would save us a lot of manua,"<div dir='ltr'>Please add bulk export — doing this one by one takes hours.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</div>", user340@example.com ,false
+TCK-100184,2024-06-10T12:00:00,feature_request,urgent,An API endpoint for usage stats would save us a lot of manua,"<p>An API endpoint for usage stats would save us a lot of manual work.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class=â€™gmail_quoteâ€™>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user184@example.com ,TRUE
+TCK-100229,2024-04-23T03:00:00,Bug Report,high,App crashes every time I open the settings page on iOS 17.,"The export to CSV button does nothing on Firefox. Console shows a 500 error.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user229@example.com ,1
+TCK-100296,2024-02-06T03:00:00,payments,urgent,I was charged twice for my subscription this month. Order OR,I cancelled last month but was still billed. Card ending 2706.,,false
+TCK-100355,2024-05-17T21:00:00,login_auth,medium,My account says suspended but I never got an email explainin,"I can't log in, it says my password is wrong but I just reset it.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user355@example.com,0
+TCK-100044,2024-06-11T13:00:00,BILLING,P2,I was charged twice for my subscription this month. Order OR,"<p>My invoice shows $203.40 but my plan should be $160.51. Can you check?<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user44@example.com,true
+TCK-100278,2024-04-21T12:00:00,shipping,urgent,Order ORD-94066 says delivered but nothing arrived. I live a,"Order ORD-74447 says delivered but nothing arrived. I live at 725 Maple St, Springfield.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",USER278@Example.COM,
+TCK-100387,2024-01-12T01:00:00,shipping,P2,Order ORD-83890 says delivered but nothing arrived. I live a,"<p>Wrong item shipped — I ordered the blue one, received black.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",,TRUE
+TCK-100107,2024-06-24T23:00:00,Bug Report,P1,Search returns no results even for items I know exist.,"Search returns no results even for items I know exist.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,true
+TCK-100195,2024-03-25T21:00:00,Shipping,P2,Can I change the delivery address on order ORD-23829? Moving,"Order ORD-19225 says delivered but nothing arrived. I live at 752 Maple St, Springfield.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user195@example.com ,true
+TCK-936040,2024-01-07T00:00:00,payments,P1,Need a VAT receipt for order ORD-76981 for my company accoun,,user337@example.com,TRUE
+TCK-100104,2024-04-08T12:00:00,defect,P2,Search returns no results even for items I know exist.,<div dir='ltr'>Search returns no results even for items I know exist.</div>,,1
+TCK-100284,2024-05-28T23:00:00,defect,low,Search returns no results even for items I know exist.,"<p>App crashes every time I open the settings page on iOS 17.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER284@Example.COM,true
+TCK-100301,2024-03-20T19:00:00,BILLING,,My invoice shows $286.41 but my plan should be $36.51. Can y,I was charged twice for my subscription this month. Order ORD-68816. Please refund.,,0
+TCK-964361,2024-03-07T22:00:00,payments,medium,My invoice shows $156.65 but my plan should be $92.97. Can y,, user200@example.com ,0
+TCK-100327,2024-02-13T19:00:00,bug_report,P1,Dashboard numbers don't match the report I download. Off by ,Dashboard numbers donâ€™t match the report I download. Off by about 12%.,,TRUE
+TCK-100072,2024-05-04T19:00:00,feature,P2,An API endpoint for usage stats would save us a lot of manua,An API endpoint for usage stats would save us a lot of manual work., user72@example.com ,false
+TCK-100213,2024-03-01T13:00:00,Feature Request,low,Would love a dark mode for the dashboard.,"Can you support SAML SSO? Our security team requires it.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,0
+TCK-100182,2024-05-20T13:00:00,account_access,medium,Two-factor code never arrives on my phone +1-555-0199. Locke,SSO login redirects me back to the login page in a loop., user182@example.com ,true
+TCK-100187,2024-03-22T18:00:00,delivery,high,"Wrong item shipped — I ordered the blue one, received black.",Package is stuck at customs for 3 weeks. Tracking hasn't updated., user187@example.com ,1
+TCK-982239,2024-03-15T03:00:00,feature,urgent,Can you support SAML SSO? Our security team requires it.,,,false
+TCK-100155,2024-01-12T00:00:00,billing ,low,My invoice shows $307.59 but my plan should be $70.75. Can y,"I was charged twice for my subscription this month. Order ORD-36201. Please refund.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user155@example.com,0
+TCK-100099,2024-04-23T04:00:00,enhancement,low,Would love a dark mode for the dashboard.,"Would love a dark mode for the dashboard.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user99@example.com ,0
+TCK-100380,2024-02-10T09:00:00,shipping,low,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"<p>Package is stuck at customs for 3 weeks. Tracking hasn't updated.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER380@Example.COM,
+TCK-100289,2024-03-27T11:00:00,feature_request,urgent,Would love a dark mode for the dashboard.,An API endpoint for usage stats would save us a lot of manual work.,user289@example.com,0
+TCK-100237,2024-05-16T17:00:00,bug_report,high,Dashboard numbers don't match the report I download. Off by ,Search returns no results even for items I know exist., user237@example.com ,
+TCK-100341,2024-06-13T03:00:00,bug,,Search returns no results even for items I know exist.,"<p>The export to CSV button does nothing on Firefox. Console shows a 500 error.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",,0
+TCK-100245,2024-04-27T06:00:00,auth,P2,Two-factor code never arrives on my phone +1-555-0111. Locke,"SSO login redirects me back to the login page in a loop.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user245@example.com ,false
+TCK-100076,2024-03-14T00:00:00,payments,high,I cancelled last month but was still billed. Card ending 492,"Need a VAT receipt for order ORD-61712 for my company accounting.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",USER76@Example.COM,
+TCK-100226,2024-05-10T15:00:00,shipping/delivery,P2,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Order ORD-10110 says delivered but nothing arrived. I live at 250 Maple St, Springfield.", user226@example.com ,false
+TCK-100136,2024-02-12T06:00:00,login,high,My account says suspended but I never got an email explainin,"Two-factor code never arrives on my phone +1-555-0190. Locked out since yesterday.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,
+TCK-100153,2024-03-25T17:00:00,Feature Request,high,An API endpoint for usage stats would save us a lot of manua,Please add bulk export — doing this one by one takes hours.,,
+TCK-100127,2024-02-27T07:00:00,billing,urgent,I cancelled last month but was still billed. Card ending 211,"My invoice shows $182.88 but my plan should be $66.91. Can you check?
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user127@example.com,
+TCK-100257,2024-06-07T04:00:00,feature_request,medium,Can you support SAML SSO? Our security team requires it.,"Please add bulk export — doing this one by one takes hours.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213", user257@example.com ,
+TCK-100161,2024-04-08T22:00:00,BILLING,P2,I was charged twice for my subscription this month. Order OR,<div dir='ltr'>Need a VAT receipt for order ORD-98250 for my company accounting.</div>,USER161@Example.COM,false
+TCK-100134,2024-05-17T02:00:00,Feature Request,,Please add bulk export — doing this one by one takes hours.,"Can you support SAML SSO? Our security team requires it.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,0
+TCK-100083,2024-01-28T09:00:00,payments,medium,I cancelled last month but was still billed. Card ending 308,I cancelled last month but was still billed. Card ending 7887.,user83@example.com,true
+TCK-100096,2024-06-18T05:00:00,login,P1,"I can't log in, it says my password is wrong but I just rese",<div dir='ltr'>SSO login redirects me back to the login page in a loop.</div>,,0
+TCK-100266,2036-05-08T00:00:00,bug_report,urgent,The export to CSV button does nothing on Firefox. Console sh,"<p>Dashboard numbers don't match the report I download. Off by about 12%.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user266@example.com,true
+TCK-100397,2024-04-06T16:00:00,login_auth,low,"I can't log in, it says my password is wrong but I just rese",My account says suspended but I never got an email explaining why.<br/><hr><span style='color:#888'>Sent from my iPhone</span>,user397@example.com,
+TCK-100146,2024-02-04T13:00:00,bug,P1,Dashboard numbers don't match the report I download. Off by ,<div dir='ltr'>Dashboard numbers don't match the report I download. Off by about 12%.</div>,,0
+TCK-100141,2024-05-19T16:00:00,billing ,medium,I cancelled last month but was still billed. Card ending 389,<div dir='ltr'>I was charged twice for my subscription this month. Order ORD-71894. Please refund.</div>,user141@example.com,true
+TCK-100006,2024-06-25T15:00:00,login,medium,"I can't log in, it says my password is wrong but I just rese",SSO login redirects me back to the login page in a loop.,user6@example.com,false
+TCK-100005,2024-04-14T23:00:00,Shipping,P2,Order ORD-21226 says delivered but nothing arrived. I live a,"<p>Package is stuck at customs for 3 weeks. Tracking hasn't updated.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user5@example.com ,1
+TCK-100065,2024-06-16T15:00:00,Billing,urgent,I was charged twice for my subscription this month. Order OR,"I was charged twice for my subscription this month. Order ORD-34385. Please refund.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user65@example.com,1
+TCK-100104,2024-04-08T12:00:00,defect,P2,Search returns no results even for items I know exist.,<div dir='ltr'>Search returns no results even for items I know exist.</div>,,1
+TCK-100223,2024-05-21T02:00:00,Shipping,P2,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Package is stuck at customs for 3 weeks. Tracking hasn't updated.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,1
+TCK-100050,2024-04-30T21:00:00,shipping,P1,Order ORD-70260 says delivered but nothing arrived. I live a,"Wrong item shipped — I ordered the blue one, received black.", user50@example.com ,TRUE
+TCK-100370,2024-05-19T00:00:00,login,medium,SSO login redirects me back to the login page in a loop.,"   	Two-factor code never arrives on my phone +1-555-0118. Locked out since yesterday.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142
+
+
+   ",,TRUE
+TCK-100321,2024-02-07T21:00:00,login,high,My account says suspended but I never got an email explainin,"SSO login redirects me back to the login page in a loop.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user321@example.com ,
+TCK-100374,2024-01-04T00:00:00,enhancement,P2,Can you support SAML SSO? Our security team requires it.,"<div dir='ltr'>Would love a dark mode for the dashboard.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</div>",user374@example.com,1
+TCK-100343,2024-03-25T10:00:00,login,low,"I can't log in, it says my password is wrong but I just rese","<p>Two-factor code never arrives on my phone +1-555-0189. Locked out since yesterday.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER343@Example.COM,0
+TCK-100283,2024-02-13T15:00:00,auth,,SSO login redirects me back to the login page in a loop.,SSO login redirects me back to the login page in a loop.,USER283@Example.COM,TRUE
+TCK-100258,2024-02-10T19:00:00,account_access,low,SSO login redirects me back to the login page in a loop.,"I can't log in, it says my password is wrong but I just reset it.",,false
+TCK-100263,2024-06-11T00:00:00,feature,P1,Would love a dark mode for the dashboard.,"Would love a dark mode for the dashboard.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user263@example.com,TRUE
+TCK-100170,2024-05-09T02:00:00,feature_request,low,Please add bulk export — doing this one by one takes hours.,"Please add bulk export — doing this one by one takes hours.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user170@example.com,1
+TCK-100045,2024-04-20T23:00:00,Bug Report,P1,Search returns no results even for items I know exist.,<div dir='ltr'>Search returns no results even for items I know exist.</div>,USER45@Example.COM,0
+TCK-100388,2024-06-11T19:00:00,bug_report,high,App crashes every time I open the settings page on iOS 17.,<div dir=â€™ltrâ€™>App crashes every time I open the settings page on iOS 17.</div>,USER388@Example.COM,
+TCK-100174,2024-01-28T07:00:00,enhancement,P1,Can you support SAML SSO? Our security team requires it.,Would love a dark mode for the dashboard.,,false
+TCK-100371,2024-05-27T01:00:00,shipping/delivery,high,"Wrong item shipped — I ordered the blue one, received black.","<p>Wrong item shipped — I ordered the blue one, received black.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",,
+TCK-946939,,Login/Auth,P2,SSO login redirects me back to the login page in a loop.,<div dir='ltr'>My account says suspended but I never got an email explaining why.</div>,,0
+TCK-100259,2024-02-02T06:00:00,Billing,P2,I cancelled last month but was still billed. Card ending 693,"I cancelled last month but was still billed. Card ending 5749.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,false
+TCK-100034,2024-04-11T21:00:00,enhancement,urgent,Please add bulk export — doing this one by one takes hours.,"   	Please add bulk export — doing this one by one takes hours.<br/><hr><span style='color:#888'>Sent from my iPhone</span>
+
+
+   ",,false
+TCK-959468,2024-04-28T14:00:00,auth,high,"I can't log in, it says my password is wrong but I just rese",,user375@example.com,TRUE
+TCK-100338,2024-05-31T11:00:00,auth,medium,SSO login redirects me back to the login page in a loop.,"<div dir='ltr'>My account says suspended but I never got an email explaining why.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</div>",USER338@Example.COM,
+TCK-100189,2024-02-11T15:00:00,Billing,P1,Need a VAT receipt for order ORD-42396 for my company accoun,"<p>I cancelled last month but was still billed. Card ending 2169.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER189@Example.COM,0
+TCK-100014,2024-05-16T00:00:00,login_auth,urgent,SSO login redirects me back to the login page in a loop.,<div dir='ltr'>SSO login redirects me back to the login page in a loop.</div>,user14@example.com,true
+TCK-100313,2024-03-18T19:00:00,delivery,medium,Order ORD-98832 says delivered but nothing arrived. I live a,"Can I change the delivery address on order ORD-32344? Moving next week.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user313@example.com ,
+TCK-100014,2024-05-16T00:00:00,login_auth,urgent,SSO login redirects me back to the login page in a loop.,<div dir='ltr'>SSO login redirects me back to the login page in a loop.</div>,user14@example.com,true
+TCK-100244,2024-03-16T07:00:00,defect,low,Search returns no results even for items I know exist.,"<p>Dashboard numbers don't match the report I download. Off by about 12%.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user244@example.com ,
+TCK-100250,2024-01-23T09:00:00,defect,low,The export to CSV button does nothing on Firefox. Console sh,"The export to CSV button does nothing on Firefox. Console shows a 500 error.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",USER250@Example.COM,0
+TCK-100064,2024-01-12T01:00:00,defect,high,Dashboard numbers don't match the report I download. Off by ,"Dashboard numbers don't match the report I download. Off by about 12%.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>",,false
+TCK-100059,2024-03-28T08:00:00,Billing,P2,Need a VAT receipt for order ORD-24573 for my company accoun,I cancelled last month but was still billed. Card ending 3273., user59@example.com ,true
+TCK-100194,2024-01-05T11:00:00,login,,My account says suspended but I never got an email explainin,"<p>I can't log in, it says my password is wrong but I just reset it.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user194@example.com,1
+TCK-100081,2024-06-21T12:00:00,account_access,medium,Two-factor code never arrives on my phone +1-555-0191. Locke,"Two-factor code never arrives on my phone +1-555-0190. Locked out since yesterday.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user81@example.com ,true
+TCK-100321,2024-02-07T21:00:00,login,high,My account says suspended but I never got an email explainin,"SSO login redirects me back to the login page in a loop.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user321@example.com ,
+TCK-100363,2024-03-19T02:00:00,shipping,high,Can I change the delivery address on order ORD-50991? Moving,Package is stuck at customs for 3 weeks. Tracking hasn't updated.,user363@example.com,true
+TCK-100361,2024-05-08T17:00:00,feature,P1,Would love a dark mode for the dashboard.,"   	An API endpoint for usage stats would save us a lot of manual work.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199
+
+
+   ",,
+TCK-100179,2024-05-24T10:00:00,feature_request,P2,Can you support SAML SSO? Our security team requires it.,"Can you support SAML SSO? Our security team requires it.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",user179@example.com,true
+TCK-100350,2024-04-23T14:00:00,shipping,,"Wrong item shipped — I ordered the blue one, received black.",Can I change the delivery address on order ORD-46747? Moving next week.,,true
+TCK-100276,2024-04-04T19:00:00,login,high,My account says suspended but I never got an email explainin,"<p>SSO login redirects me back to the login page in a loop.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user276@example.com,
+TCK-100358,2024-01-01T00:00:00,feature_request,P2,Can you support SAML SSO? Our security team requires it.,Please add bulk export — doing this one by one takes hours.<br/><hr><span style='color:#888'>Sent from my iPhone</span>,,1
+TCK-100051,2024-04-15T21:00:00,Billing,high,My invoice shows $281.91 but my plan should be $39.77. Can y,"Need a VAT receipt for order ORD-12733 for my company accounting.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>",,TRUE
+TCK-100193,2024-04-06T15:00:00,auth,low,"I can't log in, it says my password is wrong but I just rese","I can't log in, it says my password is wrong but I just reset it.<br/><hr><span style='color:#888'>Sent from my iPhone</span>",user193@example.com,0
+TCK-100115,2024-02-05T02:00:00,feature_request,medium,Would love a dark mode for the dashboard.,"Would love a dark mode for the dashboard.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213<br/><hr><span style='color:#888'>Sent from my iPhone</span>",USER115@Example.COM,false
+TCK-100157,2024-04-20T02:00:00,payments,urgent,I cancelled last month but was still billed. Card ending 620,Need a VAT receipt for order ORD-46583 for my company accounting.,USER157@Example.COM,1
+TCK-100093,2024-04-28T01:00:00,shipping/delivery,medium,Order ORD-54642 says delivered but nothing arrived. I live a,"Package is stuck at customs for 3 weeks. Tracking hasn't updated.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,0
+TCK-100056,2024-06-28T17:00:00,delivery,urgent,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Package is stuck at customs for 3 weeks. Tracking hasnâ€™t updated.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user56@example.com,0
+TCK-100362,2024-05-17T10:00:00,feature,high,Would love a dark mode for the dashboard.,Can you support SAML SSO? Our security team requires it.<br/><hr><span style='color:#888'>Sent from my iPhone</span>,,true
+TCK-100027,2024-02-13T02:00:00,Login/Auth,low,"I can't log in, it says my password is wrong but I just rese","SSO login redirects me back to the login page in a loop.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user27@example.com,TRUE
+TCK-100348,2024-05-31T15:00:00,defect,P1,The export to CSV button does nothing on Firefox. Console sh,"Search returns no results even for items I know exist.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,1
+TCK-100039,2024-04-15T10:00:00,bug_report,P2,Dashboard numbers don't match the report I download. Off by ,"Dashboard numbers don't match the report I download. Off by about 12%.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,1
+TCK-100258,2024-02-10T19:00:00,account_access,low,SSO login redirects me back to the login page in a loop.,"I can't log in, it says my password is wrong but I just reset it.",,false
+TCK-100079,2024-06-11T23:00:00,Shipping,low,"Wrong item shipped — I ordered the blue one, received black.","Wrong item shipped â€” I ordered the blue one, received black.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213<br/><hr><span style=â€™color:#888â€™>Sent from my iPhone</span>",user79@example.com,TRUE
+TCK-100080,2024-02-10T01:00:00,delivery,high,Package is stuck at customs for 3 weeks. Tracking hasn't upd,Package is stuck at customs for 3 weeks. Tracking hasn't updated., user80@example.com ,1
+TCK-100131,2024-04-27T08:00:00,Login/Auth,urgent,Two-factor code never arrives on my phone +1-555-0187. Locke,"My account says suspended but I never got an email explaining why.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user131@example.com ,1
+TCK-100224,2024-03-01T03:00:00,Login/Auth,low,"I can't log in, it says my password is wrong but I just rese",Two-factor code never arrives on my phone +1-555-0114. Locked out since yesterday.,USER224@Example.COM,1
+TCK-100151,2034-03-16T00:00:00,delivery,P2,"Wrong item shipped — I ordered the blue one, received black.","Order ORD-39218 says delivered but nothing arrived. I live at 682 Maple St, Springfield.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",USER151@Example.COM,false
+TCK-100053,2024-01-31T19:00:00,enhancement,P1,Would love a dark mode for the dashboard.,"Would love a dark mode for the dashboard.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user53@example.com,0
+TCK-100306,2024-05-31T15:00:00,Feature Request,P1,Would love a dark mode for the dashboard.,<div dir='ltr'>Would love a dark mode for the dashboard.</div>,,0
+TCK-100234,2024-02-11T13:00:00,login_auth,low,Two-factor code never arrives on my phone +1-555-0189. Locke,SSO login redirects me back to the login page in a loop.,,TRUE
+TCK-100124,2024-05-02T11:00:00,login_auth,,SSO login redirects me back to the login page in a loop.,"SSO login redirects me back to the login page in a loop.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style='color:#888'>Sent from my iPhone</span>",USER124@Example.COM,0
+TCK-100225,2024-04-13T22:00:00,billing ,,I cancelled last month but was still billed. Card ending 762,My invoice shows $96.67 but my plan should be $146.47. Can you check?<br/><hr><span style='color:#888'>Sent from my iPhone</span>,,true
+TCK-100385,2024-05-15T07:00:00,defect,P2,Dashboard numbers don't match the report I download. Off by ,"Dashboard numbers don't match the report I download. Off by about 12%.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user385@example.com,1
+TCK-100316,2024-01-20T01:00:00,Bug Report,urgent,Search returns no results even for items I know exist.,The export to CSV button does nothing on Firefox. Console shows a 500 error.<br/><hr><span style='color:#888'>Sent from my iPhone</span>, user316@example.com ,0
+TCK-100395,2024-04-18T00:00:00,enhancement,high,Would love a dark mode for the dashboard.,"<p>An API endpoint for usage stats would save us a lot of manual work.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER395@Example.COM,0
+TCK-100003,2024-05-26T05:00:00,enhancement,high,Please add bulk export — doing this one by one takes hours.,"Can you support SAML SSO? Our security team requires it.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style='color:#888'>Sent from my iPhone</span>",USER3@Example.COM,
+TCK-100054,2024-04-06T13:00:00,BILLING,,I was charged twice for my subscription this month. Order OR,I cancelled last month but was still billed. Card ending 5059., user54@example.com ,TRUE
+TCK-100339,2024-05-30T23:00:00,shipping,urgent,Can I change the delivery address on order ORD-19173? Moving,"Wrong item shipped — I ordered the blue one, received black.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER339@Example.COM,1
+TCK-100133,2024-06-27T08:00:00,login_auth,P1,Two-factor code never arrives on my phone +1-555-0172. Locke,"   	SSO login redirects me back to the login page in a loop.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213
+
+
+   ",user133@example.com,TRUE
+TCK-100286,2024-04-20T21:00:00,account_access,medium,Two-factor code never arrives on my phone +1-555-0170. Locke,"<div dir='ltr'>I can't log in, it says my password is wrong but I just reset it.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</div>", user286@example.com ,true
+TCK-100210,2024-02-12T04:00:00,defect,,Dashboard numbers don't match the report I download. Off by ,"Dashboard numbers don't match the report I download. Off by about 12%.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user210@example.com ,true
+TCK-100316,2024-01-20T01:00:00,Bug Report,urgent,Search returns no results even for items I know exist.,The export to CSV button does nothing on Firefox. Console shows a 500 error.<br/><hr><span style='color:#888'>Sent from my iPhone</span>, user316@example.com ,0
+TCK-100336,2024-04-05T01:00:00,auth,low,"I can't log in, it says my password is wrong but I just rese","Two-factor code never arrives on my phone +1-555-0183. Locked out since yesterday.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",USER336@Example.COM,TRUE
+TCK-100321,2024-02-07T21:00:00,login,high,My account says suspended but I never got an email explainin,"SSO login redirects me back to the login page in a loop.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user321@example.com ,
+TCK-100325,2024-03-18T17:00:00,billing,high,I was charged twice for my subscription this month. Order OR,My invoice shows $139.43 but my plan should be $175.19. Can you check?,,false
+TCK-100366,2024-02-04T14:00:00,feature,low,Please add bulk export — doing this one by one takes hours.,"An API endpoint for usage stats would save us a lot of manual work.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user366@example.com ,TRUE
+TCK-100090,2024-06-13T22:00:00,billing,low,Need a VAT receipt for order ORD-11553 for my company accoun,"I was charged twice for my subscription this month. Order ORD-97584. Please refund.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user90@example.com ,false
+TCK-100021,2024-04-21T17:00:00,auth,high,My account says suspended but I never got an email explainin,"<p>My account says suspended but I never got an email explaining why.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user21@example.com,TRUE
+TCK-100075,2024-04-11T21:00:00,Bug Report,urgent,Dashboard numbers don't match the report I download. Off by ,"Search returns no results even for items I know exist.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,TRUE
+TCK-100346,2024-01-21T20:00:00,login_auth,,"I can't log in, it says my password is wrong but I just rese","<p>I can't log in, it says my password is wrong but I just reset it.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user346@example.com ,0
+TCK-100303,2024-05-19T11:00:00,Bug Report,P2,Dashboard numbers don't match the report I download. Off by ,"App crashes every time I open the settings page on iOS 17.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,0
+TCK-100368,2024-05-12T17:00:00,bug_report,urgent,The export to CSV button does nothing on Firefox. Console sh,Search returns no results even for items I know exist.,,0
+TCK-100123,2024-04-18T20:00:00,feature_request,urgent,Can you support SAML SSO? Our security team requires it.,Would love a dark mode for the dashboard.,USER123@Example.COM,
+TCK-100248,2024-01-28T15:00:00,BILLING,,I was charged twice for my subscription this month. Order OR,Need a VAT receipt for order ORD-53634 for my company accounting.,user248@example.com,TRUE
+TCK-100071,2024-03-31T06:00:00,defect,high,The export to CSV button does nothing on Firefox. Console sh,<div dir='ltr'>App crashes every time I open the settings page on iOS 17.</div>,user71@example.com,0
+TCK-100332,2024-01-16T05:00:00,login_auth,,My account says suspended but I never got an email explainin,"My account says suspended but I never got an email explaining why.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user332@example.com,
+TCK-100169,2024-05-18T09:00:00,account_access,,"I can't log in, it says my password is wrong but I just rese","<div dir='ltr'>I can't log in, it says my password is wrong but I just reset it.</div>",USER169@Example.COM,0
+TCK-100122,2024-03-24T21:00:00,defect,P1,Search returns no results even for items I know exist.,"   	<p>Search returns no results even for items I know exist.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>
+
+
+   ",USER122@Example.COM,
+TCK-100147,2024-05-07T04:00:00,Billing,low,Need a VAT receipt for order ORD-62461 for my company accoun,I was charged twice for my subscription this month. Order ORD-16014. Please refund.,USER147@Example.COM,true
+TCK-100363,2024-03-19T02:00:00,shipping,high,Can I change the delivery address on order ORD-50991? Moving,Package is stuck at customs for 3 weeks. Tracking hasn't updated.,user363@example.com,true
+TCK-100135,2024-06-14T08:00:00,BILLING,urgent,I was charged twice for my subscription this month. Order OR,"<div dir='ltr'>My invoice shows $173.66 but my plan should be $92.44. Can you check?<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</div>",user135@example.com,false
+TCK-100133,2024-06-27T08:00:00,login_auth,P1,Two-factor code never arrives on my phone +1-555-0172. Locke,"   	SSO login redirects me back to the login page in a loop.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213
+
+
+   ",user133@example.com,TRUE
+TCK-100399,2024-03-23T13:00:00,Login/Auth,medium,My account says suspended but I never got an email explainin,"<div dir='ltr'>I can't log in, it says my password is wrong but I just reset it.</div>", user399@example.com ,TRUE
+TCK-100171,2024-05-26T10:00:00,enhancement,urgent,An API endpoint for usage stats would save us a lot of manua,"   	Would love a dark mode for the dashboard.
+
+
+   ", user171@example.com ,false
+TCK-100114,2024-06-18T10:00:00,account_access,P2,SSO login redirects me back to the login page in a loop.,"   	I can't log in, it says my password is wrong but I just reset it.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style='color:#888'>Sent from my iPhone</span>
+
+
+   ", user114@example.com ,TRUE
+TCK-100299,2024-02-20T03:00:00,billing ,,My invoice shows $339.89 but my plan should be $176.66. Can ,"I cancelled last month but was still billed. Card ending 5986.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",USER299@Example.COM,TRUE
+TCK-100050,2024-04-30T21:00:00,shipping,P1,Order ORD-70260 says delivered but nothing arrived. I live a,"Wrong item shipped — I ordered the blue one, received black.", user50@example.com ,TRUE
+TCK-100199,2024-02-22T06:00:00,enhancement,P1,Would love a dark mode for the dashboard.,Would love a dark mode for the dashboard., user199@example.com ,1
+TCK-982009,2024-03-23T04:00:00,,medium,Can I change the delivery address on order ORD-93611? Moving,"<div dir='ltr'>Wrong item shipped — I ordered the blue one, received black.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</div>",,
+TCK-100331,2024-03-03T14:00:00,bug_report,P1,The export to CSV button does nothing on Firefox. Console sh,Dashboard numbers don't match the report I download. Off by about 12%.,user331@example.com,
+TCK-100303,2024-05-19T11:00:00,Bug Report,P2,Dashboard numbers don't match the report I download. Off by ,"App crashes every time I open the settings page on iOS 17.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,0
+TCK-100353,2024-05-13T17:00:00,Shipping,low,Can I change the delivery address on order ORD-54225? Moving,"Can I change the delivery address on order ORD-17708? Moving next week.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,TRUE
+TCK-100030,2024-06-19T19:00:00,Login/Auth,low,"I can't log in, it says my password is wrong but I just rese",SSO login redirects me back to the login page in a loop.,user30@example.com,
+TCK-100117,2034-07-06T00:00:00,feature_request,medium,Can you support SAML SSO? Our security team requires it.,"Can you support SAML SSO? Our security team requires it.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,true
+TCK-100149,2024-02-23T13:00:00,shipping/delivery,urgent,Can I change the delivery address on order ORD-31679? Moving,"   	Order ORD-66734 says delivered but nothing arrived. I live at 869 Maple St, Springfield.
+
+
+   ",USER149@Example.COM,1
+TCK-100235,2024-01-21T12:00:00,Bug Report,medium,Search returns no results even for items I know exist.,"<div dir='ltr'>The export to CSV button does nothing on Firefox. Console shows a 500 error.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</div>",user235@example.com,false
+TCK-100227,2024-02-16T20:00:00,shipping/delivery,urgent,Can I change the delivery address on order ORD-89223? Moving,Package is stuck at customs for 3 weeks. Tracking hasn't updated., user227@example.com ,0
+TCK-100254,2024-03-16T05:00:00,shipping,high,Order ORD-89711 says delivered but nothing arrived. I live a,"   	Package is stuck at customs for 3 weeks. Tracking hasnâ€™t updated.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style=â€™color:#888â€™>Sent from my iPhone</span>
+
+
+   ",USER254@Example.COM,true
+TCK-100069,2024-05-21T20:00:00,Billing,high,My invoice shows $387.50 but my plan should be $197.54. Can ,<div dir='ltr'>Need a VAT receipt for order ORD-92203 for my company accounting.</div>,,1
+TCK-100097,2024-06-16T14:00:00,feature,high,An API endpoint for usage stats would save us a lot of manua,Please add bulk export — doing this one by one takes hours.,USER97@Example.COM,
+TCK-100202,2024-03-29T06:00:00,account_access,,Two-factor code never arrives on my phone +1-555-0105. Locke,"SSO login redirects me back to the login page in a loop.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213<br/><hr><span style='color:#888'>Sent from my iPhone</span>",USER202@Example.COM,true
+TCK-100156,2024-05-05T12:00:00,bug,urgent,App crashes every time I open the settings page on iOS 17.,Search returns no results even for items I know exist.,user156@example.com,0
+TCK-100218,2024-01-13T18:00:00,shipping,P1,Order ORD-73263 says delivered but nothing arrived. I live a,"<p>Order ORD-45585 says delivered but nothing arrived. I live at 859 Maple St, Springfield.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",,TRUE
+TCK-100373,2024-06-20T23:00:00,login,P2,SSO login redirects me back to the login page in a loop.,"Two-factor code never arrives on my phone +1-555-0157. Locked out since yesterday.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user373@example.com ,0
+TCK-100277,2024-05-14T03:00:00,auth,high,"I can't log in, it says my password is wrong but I just rese",SSO login redirects me back to the login page in a loop., user277@example.com ,true
+TCK-100019,2024-01-28T12:00:00,Shipping,P1,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Package is stuck at customs for 3 weeks. Tracking hasn't updated.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user19@example.com,false
+TCK-100077,2024-06-11T08:00:00,login,urgent,SSO login redirects me back to the login page in a loop.,"I can't log in, it says my password is wrong but I just reset it.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style='color:#888'>Sent from my iPhone</span>",user77@example.com,false
+TCK-100319,2024-04-12T06:00:00,login,low,My account says suspended but I never got an email explainin,"I can't log in, it says my password is wrong but I just reset it.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213", user319@example.com ,1
+TCK-100028,2024-05-22T01:00:00,bug,urgent,Search returns no results even for items I know exist.,The export to CSV button does nothing on Firefox. Console shows a 500 error.,user28@example.com,1
+TCK-100165,2024-05-18T06:00:00,feature,low,Can you support SAML SSO? Our security team requires it.,"Would love a dark mode for the dashboard.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,false
+TCK-100200,2024-03-07T22:00:00,payments,medium,My invoice shows $156.65 but my plan should be $92.97. Can y,Need a VAT receipt for order ORD-44413 for my company accounting., user200@example.com ,0
+TCK-100066,2035-04-27T00:00:00,Feature Request,P1,Please add bulk export — doing this one by one takes hours.,"Can you support SAML SSO? Our security team requires it.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user66@example.com ,1
+TCK-100013,2024-02-05T02:00:00,payments,urgent,Need a VAT receipt for order ORD-91351 for my company accoun,"I cancelled last month but was still billed. Card ending 1685.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,0
+TCK-100288,2024-02-22T22:00:00,shipping,high,Can I change the delivery address on order ORD-67325? Moving,"<p>Can I change the delivery address on order ORD-21825? Moving next week.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",,false
+TCK-100001,2024-04-10T01:00:00,delivery,P2,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Order ORD-22156 says delivered but nothing arrived. I live at 757 Maple St, Springfield.",user1@example.com,0
+TCK-100081,2024-06-21T12:00:00,account_access,medium,Two-factor code never arrives on my phone +1-555-0191. Locke,"Two-factor code never arrives on my phone +1-555-0190. Locked out since yesterday.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user81@example.com ,true
+TCK-100208,2024-05-09T20:00:00,Login/Auth,P2,"I can't log in, it says my password is wrong but I just rese","Two-factor code never arrives on my phone +1-555-0158. Locked out since yesterday.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user208@example.com ,
+TCK-100094,2024-02-22T15:00:00,bug,,Search returns no results even for items I know exist.,<div dir='ltr'>App crashes every time I open the settings page on iOS 17.</div>,,true
+TCK-100207,2024-03-03T19:00:00,enhancement,P1,Please add bulk export — doing this one by one takes hours.,Please add bulk export — doing this one by one takes hours.<br/><hr><span style='color:#888'>Sent from my iPhone</span>, user207@example.com ,false
+TCK-100352,2024-04-06T17:00:00,feature_request,P2,Can you support SAML SSO? Our security team requires it.,"Please add bulk export — doing this one by one takes hours.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",USER352@Example.COM,0
+TCK-100394,2024-04-26T17:00:00,BILLING,medium,My invoice shows $234.71 but my plan should be $131.78. Can ,"<div dir=â€™ltrâ€™>I cancelled last month but was still billed. Card ending 7876.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</div>",,
+TCK-100022,2024-06-07T17:00:00,auth,medium,"I can't log in, it says my password is wrong but I just rese","I canâ€™t log in, it says my password is wrong but I just reset it.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style=â€™color:#888â€™>Sent from my iPhone</span>", user22@example.com ,0
+TCK-100043,2024-03-11T17:00:00,Billing,high,My invoice shows $21.45 but my plan should be $47.26. Can yo,"<div dir='ltr'>Need a VAT receipt for order ORD-22015 for my company accounting.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</div>",USER43@Example.COM,true
+TCK-100391,2024-01-15T13:00:00,bug_report,,App crashes every time I open the settings page on iOS 17.,App crashes every time I open the settings page on iOS 17., user391@example.com ,true
+TCK-100311,2024-05-14T01:00:00,shipping,P2,Order ORD-98029 says delivered but nothing arrived. I live a,"Order ORD-27527 says delivered but nothing arrived. I live at 698 Maple St, Springfield.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user311@example.com ,false
+TCK-100185,2024-06-11T12:00:00,account_access,high,My account says suspended but I never got an email explainin,"Two-factor code never arrives on my phone +1-555-0121. Locked out since yesterday.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user185@example.com ,1
+TCK-100176,2024-02-09T22:00:00,Feature Request,P2,Can you support SAML SSO? Our security team requires it.,"Please add bulk export — doing this one by one takes hours.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user176@example.com ,1
+TCK-100220,2024-04-29T13:00:00,Feature Request,medium,Can you support SAML SSO? Our security team requires it.,"Can you support SAML SSO? Our security team requires it.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user220@example.com,false
+TCK-934340,2024-05-04T19:00:00,,P2,An API endpoint for usage stats would save us a lot of manua,An API endpoint for usage stats would save us a lot of manual work., user72@example.com ,false
+TCK-100241,2037-05-28T00:00:00,shipping,,"Wrong item shipped — I ordered the blue one, received black.",Package is stuck at customs for 3 weeks. Tracking hasnâ€™t updated.,,1
+TCK-100344,2024-02-07T07:00:00,auth,urgent,Two-factor code never arrives on my phone +1-555-0121. Locke,My account says suspended but I never got an email explaining why., user344@example.com ,true
+TCK-100280,2024-03-29T19:00:00,Feature Request,medium,Would love a dark mode for the dashboard.,"<div dir=â€™ltrâ€™>Please add bulk export â€” doing this one by one takes hours.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</div>",USER280@Example.COM,false
+TCK-100211,2024-06-01T07:00:00,login,low,Two-factor code never arrives on my phone +1-555-0163. Locke,"SSO login redirects me back to the login page in a loop.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user211@example.com ,1
+TCK-100012,2024-04-23T20:00:00,delivery,medium,Can I change the delivery address on order ORD-82309? Moving,"   	<p>Package is stuck at customs for 3 weeks. Tracking hasn't updated.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>
+
+
+   ",USER12@Example.COM,1
+TCK-100057,2024-05-30T09:00:00,delivery,urgent,Can I change the delivery address on order ORD-75916? Moving,Package is stuck at customs for 3 weeks. Tracking hasn't updated., user57@example.com ,TRUE
+TCK-100007,2024-03-23T22:00:00,billing ,medium,I was charged twice for my subscription this month. Order OR,"I was charged twice for my subscription this month. Order ORD-53309. Please refund.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",user7@example.com,
+TCK-100026,2024-03-19T16:00:00,login,high,"I can't log in, it says my password is wrong but I just rese",SSO login redirects me back to the login page in a loop.<br/><hr><span style='color:#888'>Sent from my iPhone</span>,,true
+TCK-100158,2024-06-11T02:00:00,billing,low,I cancelled last month but was still billed. Card ending 499,"My invoice shows $298.78 but my plan should be $113.21. Can you check?
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,0
+TCK-100268,2024-06-09T08:00:00,login,P2,"I can't log in, it says my password is wrong but I just rese",My account says suspended but I never got an email explaining why.,,true
+TCK-100334,2024-06-27T11:00:00,billing,P1,I cancelled last month but was still billed. Card ending 718,"I cancelled last month but was still billed. Card ending 1564.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER334@Example.COM,TRUE
+TCK-100291,2024-01-10T03:00:00,feature,,Please add bulk export — doing this one by one takes hours.,"<div dir='ltr'>Can you support SAML SSO? Our security team requires it.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</div>",USER291@Example.COM,0
+TCK-100031,2024-04-28T18:00:00,delivery,,Order ORD-31079 says delivered but nothing arrived. I live a,"Order ORD-32962 says delivered but nothing arrived. I live at 609 Maple St, Springfield.", user31@example.com ,1
+TCK-100233,2024-04-25T04:00:00,Shipping,high,Order ORD-98185 says delivered but nothing arrived. I live a,"Wrong item shipped — I ordered the blue one, received black.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user233@example.com ,TRUE
+TCK-974946,2024-04-21T12:00:00,shipping,urgent,Order ORD-94066 says delivered but nothing arrived. I live a,,USER278@Example.COM,
+TCK-100317,2024-03-07T02:00:00,feature,,Can you support SAML SSO? Our security team requires it.,"<div dir='ltr'>Would love a dark mode for the dashboard.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</div>",USER317@Example.COM,true
+TCK-100217,2024-04-30T16:00:00,bug,high,The export to CSV button does nothing on Firefox. Console sh,"The export to CSV button does nothing on Firefox. Console shows a 500 error.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>",user217@example.com,TRUE
+TCK-100126,2024-05-01T19:00:00,payments,urgent,My invoice shows $177.98 but my plan should be $85.26. Can y,"I cancelled last month but was still billed. Card ending 8982.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user126@example.com ,1
+TCK-100116,2024-06-25T01:00:00,billing ,low,Need a VAT receipt for order ORD-47002 for my company accoun,"Need a VAT receipt for order ORD-39427 for my company accounting.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213<br/><hr><span style='color:#888'>Sent from my iPhone</span>",USER116@Example.COM,TRUE
+TCK-100251,2024-03-05T12:00:00,login,urgent,SSO login redirects me back to the login page in a loop.,"   	Two-factor code never arrives on my phone +1-555-0116. Locked out since yesterday.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213
+
+
+   ", user251@example.com ,0
+TCK-100396,2024-04-14T18:00:00,feature_request,,An API endpoint for usage stats would save us a lot of manua,"Please add bulk export — doing this one by one takes hours.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,true
+TCK-960178,2024-06-02T05:00:00,account_access,,SSO login redirects me back to the login page in a loop.,,,TRUE
+TCK-100378,2024-03-25T18:00:00,Feature Request,medium,Would love a dark mode for the dashboard.,"   	Please add bulk export — doing this one by one takes hours.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142
+
+
+   ", user378@example.com ,1
+TCK-100024,2024-03-24T19:00:00,login_auth,high,My account says suspended but I never got an email explainin,My account says suspended but I never got an email explaining why., user24@example.com ,TRUE
+TCK-100295,2024-06-20T20:00:00,bug_report,high,Search returns no results even for items I know exist.,"The export to CSV button does nothing on Firefox. Console shows a 500 error.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,TRUE
+TCK-100326,2024-06-23T23:00:00,feature,urgent,An API endpoint for usage stats would save us a lot of manua,"   	Please add bulk export — doing this one by one takes hours.
+
+
+   ", user326@example.com ,
+TCK-100040,2024-05-15T15:00:00,Feature Request,low,An API endpoint for usage stats would save us a lot of manua,"<div dir='ltr'>Can you support SAML SSO? Our security team requires it.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</div>",,1
+TCK-100386,2024-06-11T22:00:00,defect,urgent,Search returns no results even for items I know exist.,App crashes every time I open the settings page on iOS 17.,user386@example.com,true
+TCK-997299,2024-03-25T21:00:00,Shipping,P2,Can I change the delivery address on order ORD-23829? Moving,, user195@example.com ,true
+TCK-100347,2024-04-22T17:00:00,shipping,P1,Can I change the delivery address on order ORD-28201? Moving,Can I change the delivery address on order ORD-54112? Moving next week.,USER347@Example.COM,TRUE
+TCK-100292,2024-05-13T17:00:00,bug_report,low,Search returns no results even for items I know exist.,"The export to CSV button does nothing on Firefox. Console shows a 500 error.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user292@example.com ,0
+TCK-100154,2024-02-09T09:00:00,enhancement,P2,An API endpoint for usage stats would save us a lot of manua,"Please add bulk export — doing this one by one takes hours.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user154@example.com ,false
+TCK-100212,2024-04-04T22:00:00,payments,urgent,My invoice shows $114.28 but my plan should be $24.93. Can y,"Need a VAT receipt for order ORD-41179 for my company accounting.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user212@example.com,
+TCK-100048,2024-03-14T10:00:00,Login/Auth,high,Two-factor code never arrives on my phone +1-555-0106. Locke,"   	SSO login redirects me back to the login page in a loop.<br/><hr><span style='color:#888'>Sent from my iPhone</span>
+
+
+   ",USER48@Example.COM,1
+TCK-100240,2024-05-17T05:00:00,feature,high,Please add bulk export — doing this one by one takes hours.,"Please add bulk export — doing this one by one takes hours.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user240@example.com ,false
+TCK-100035,2024-04-23T07:00:00,Login/Auth,low,My account says suspended but I never got an email explainin,"My account says suspended but I never got an email explaining why.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,TRUE
+TCK-100008,2024-01-26T17:00:00,payments,low,I was charged twice for my subscription this month. Order OR,<div dir='ltr'>I was charged twice for my subscription this month. Order ORD-62772. Please refund.</div>, user8@example.com ,false
+TCK-100172,2024-03-11T02:00:00,BILLING,P1,I cancelled last month but was still billed. Card ending 515,"   	I cancelled last month but was still billed. Card ending 1089.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142
+
+
+   ", user172@example.com ,1
+TCK-100020,2024-05-23T00:00:00,bug,P1,App crashes every time I open the settings page on iOS 17.,"<p>Search returns no results even for items I know exist.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user20@example.com ,
+TCK-100270,2024-05-08T22:00:00,BILLING,P2,I was charged twice for my subscription this month. Order OR,"I cancelled last month but was still billed. Card ending 9433.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,false
+TCK-100273,2024-05-20T18:00:00,BILLING,,My invoice shows $371.86 but my plan should be $70.61. Can y,"My invoice shows $256.28 but my plan should be $71.29. Can you check?
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",USER273@Example.COM,true
+TCK-100018,2024-06-07T14:00:00,payments,P2,I cancelled last month but was still billed. Card ending 830,"I was charged twice for my subscription this month. Order ORD-65724. Please refund.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user18@example.com ,0
+TCK-100206,2024-05-21T07:00:00,Feature Request,P1,Can you support SAML SSO? Our security team requires it.,"Please add bulk export — doing this one by one takes hours.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,1
+TCK-100067,2024-05-27T16:00:00,billing,urgent,I was charged twice for my subscription this month. Order OR,My invoice shows $348.19 but my plan should be $125.69. Can you check?,,1
+TCK-100394,2024-04-26T17:00:00,BILLING,medium,My invoice shows $234.71 but my plan should be $131.78. Can ,"<div dir=â€™ltrâ€™>I cancelled last month but was still billed. Card ending 7876.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</div>",,
+TCK-100236,2024-06-18T21:00:00,feature_request,low,An API endpoint for usage stats would save us a lot of manua,"An API endpoint for usage stats would save us a lot of manual work.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user236@example.com ,0
+TCK-100078,2024-06-04T02:00:00,defect,medium,Search returns no results even for items I know exist.,App crashes every time I open the settings page on iOS 17.,USER78@Example.COM,true
+TCK-100009,2024-03-15T07:00:00,bug_report,,Dashboard numbers don't match the report I download. Off by ,The export to CSV button does nothing on Firefox. Console shows a 500 error.,user9@example.com,false
+TCK-100312,2024-04-13T11:00:00,Billing,medium,Need a VAT receipt for order ORD-57579 for my company accoun,"I was charged twice for my subscription this month. Order ORD-70646. Please refund.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213", user312@example.com ,true
+TCK-100010,2024-06-27T10:00:00,BILLING,medium,I cancelled last month but was still billed. Card ending 591,"I was charged twice for my subscription this month. Order ORD-98501. Please refund.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user10@example.com,true
+TCK-100121,2024-01-08T10:00:00,Billing,,Need a VAT receipt for order ORD-26880 for my company accoun,"I was charged twice for my subscription this month. Order ORD-18083. Please refund.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user121@example.com ,
+TCK-100360,2024-05-23T06:00:00,Bug Report,urgent,Search returns no results even for items I know exist.,App crashes every time I open the settings page on iOS 17.,user360@example.com,
+TCK-100060,2024-05-22T04:00:00,billing,P2,I cancelled last month but was still billed. Card ending 133,"Need a VAT receipt for order ORD-88215 for my company accounting.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213", user60@example.com ,true
+TCK-100087,2024-01-25T20:00:00,account_access,,Two-factor code never arrives on my phone +1-555-0124. Locke,"<p>SSO login redirects me back to the login page in a loop.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user87@example.com,
+TCK-100231,2024-05-10T18:00:00,Login/Auth,,Two-factor code never arrives on my phone +1-555-0196. Locke,"My account says suspended but I never got an email explaining why.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",user231@example.com,true
+TCK-100063,2024-04-10T21:00:00,defect,medium,Search returns no results even for items I know exist.,"Dashboard numbers don't match the report I download. Off by about 12%.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",user63@example.com,true
+TCK-100061,2024-01-16T03:00:00,Bug Report,urgent,App crashes every time I open the settings page on iOS 17.,"Dashboard numbers don't match the report I download. Off by about 12%.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user61@example.com ,true
+TCK-100302,2024-06-26T03:00:00,BILLING,P2,Need a VAT receipt for order ORD-93422 for my company accoun,"My invoice shows $230.20 but my plan should be $33.17. Can you check?
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER302@Example.COM,0
+TCK-100264,2024-04-16T11:00:00,billing ,medium,Need a VAT receipt for order ORD-48088 for my company accoun,"<p>Need a VAT receipt for order ORD-24459 for my company accounting.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class=â€™gmail_quoteâ€™>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user264@example.com ,
+TCK-100023,2024-05-26T05:00:00,login_auth,P2,SSO login redirects me back to the login page in a loop.,"   	I can't log in, it says my password is wrong but I just reset it.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142
+
+
+   ", user23@example.com ,
+TCK-100255,2024-05-03T05:00:00,billing ,high,Need a VAT receipt for order ORD-58867 for my company accoun,Need a VAT receipt for order ORD-98744 for my company accounting.,user255@example.com,false
+TCK-100252,2024-02-24T21:00:00,delivery,medium,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"<p>Package is stuck at customs for 3 weeks. Tracking hasn't updated.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER252@Example.COM,0
+TCK-100025,2024-06-15T18:00:00,login,,My account says suspended but I never got an email explainin,My account says suspended but I never got an email explaining why., user25@example.com ,
+TCK-100100,2024-06-13T20:00:00,feature_request,P1,An API endpoint for usage stats would save us a lot of manua,"<p>Please add bulk export — doing this one by one takes hours.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user100@example.com,
+TCK-100382,2024-06-18T16:00:00,defect,P2,App crashes every time I open the settings page on iOS 17.,"Dashboard numbers don't match the report I download. Off by about 12%.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213<br/><hr><span style='color:#888'>Sent from my iPhone</span>",USER382@Example.COM,
+TCK-100118,2024-05-07T03:00:00,login_auth,P2,"I can't log in, it says my password is wrong but I just rese","Two-factor code never arrives on my phone +1-555-0105. Locked out since yesterday.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER118@Example.COM,false
+TCK-100162,2024-01-30T01:00:00,Bug Report,medium,Search returns no results even for items I know exist.,<div dir=â€™ltrâ€™>Dashboard numbers donâ€™t match the report I download. Off by about 12%.</div>,,false
+TCK-100222,2024-04-22T18:00:00,Bug Report,P1,Search returns no results even for items I know exist.,"<p>Dashboard numbers don't match the report I download. Off by about 12%.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER222@Example.COM,TRUE
+TCK-100215,2024-03-11T18:00:00,defect,P1,The export to CSV button does nothing on Firefox. Console sh,"Search returns no results even for items I know exist.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,TRUE
+TCK-100293,2024-06-17T21:00:00,Feature Request,P1,An API endpoint for usage stats would save us a lot of manua,An API endpoint for usage stats would save us a lot of manual work.<br/><hr><span style='color:#888'>Sent from my iPhone</span>,USER293@Example.COM,1
+TCK-100038,2024-06-13T22:00:00,enhancement,P2,Can you support SAML SSO? Our security team requires it.,Please add bulk export — doing this one by one takes hours.,user38@example.com,1
+TCK-100142,2035-03-17T00:00:00,bug,,Dashboard numbers don't match the report I download. Off by ,Dashboard numbers don't match the report I download. Off by about 12%.,USER142@Example.COM,false
+TCK-100315,2024-04-24T02:00:00,login,low,My account says suspended but I never got an email explainin,"<p>My account says suspended but I never got an email explaining why.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user315@example.com ,true
+TCK-100377,2024-04-15T20:00:00,login,urgent,My account says suspended but I never got an email explainin,My account says suspended but I never got an email explaining why., user377@example.com ,true
+TCK-100295,2024-06-20T20:00:00,bug_report,high,Search returns no results even for items I know exist.,"The export to CSV button does nothing on Firefox. Console shows a 500 error.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,TRUE
+TCK-100269,2024-05-20T14:00:00,Billing,medium,My invoice shows $179.85 but my plan should be $31.98. Can y,"I was charged twice for my subscription this month. Order ORD-26803. Please refund.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,false
+TCK-100108,2024-04-27T07:00:00,feature_request,low,Would love a dark mode for the dashboard.,An API endpoint for usage stats would save us a lot of manual work., user108@example.com ,false
+TCK-100308,2035-10-07T00:00:00,login,low,SSO login redirects me back to the login page in a loop.,"<p>Two-factor code never arrives on my phone +1-555-0149. Locked out since yesterday.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user308@example.com ,0
+TCK-100145,2024-02-06T06:00:00,bug,urgent,Dashboard numbers don't match the report I download. Off by ,"The export to CSV button does nothing on Firefox. Console shows a 500 error.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user145@example.com ,false
+TCK-100197,2024-04-04T04:00:00,bug,low,The export to CSV button does nothing on Firefox. Console sh,"<div dir='ltr'>Search returns no results even for items I know exist.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</div>",USER197@Example.COM,TRUE
+TCK-100033,2024-02-08T17:00:00,bug_report,,App crashes every time I open the settings page on iOS 17.,The export to CSV button does nothing on Firefox. Console shows a 500 error.,USER33@Example.COM,0
+TCK-100287,2024-05-27T13:00:00,Bug Report,,App crashes every time I open the settings page on iOS 17.,Dashboard numbers don't match the report I download. Off by about 12%.<br/><hr><span style='color:#888'>Sent from my iPhone</span>, user287@example.com ,0
+TCK-100119,2024-02-07T04:00:00,Shipping,P1,Can I change the delivery address on order ORD-51160? Moving,"<div dir='ltr'>Wrong item shipped — I ordered the blue one, received black.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</div>", user119@example.com ,TRUE
+TCK-100164,2024-04-04T10:00:00,feature,,Can you support SAML SSO? Our security team requires it.,"Please add bulk export — doing this one by one takes hours.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER164@Example.COM,
+TCK-100357,2024-02-12T08:00:00,Shipping,,Order ORD-33680 says delivered but nothing arrived. I live a,"Order ORD-80452 says delivered but nothing arrived. I live at 847 Maple St, Springfield.",user357@example.com,false
+TCK-100238,2024-03-22T09:00:00,login_auth,urgent,SSO login redirects me back to the login page in a loop.,SSO login redirects me back to the login page in a loop.,user238@example.com,0
+TCK-100109,2024-03-20T22:00:00,login_auth,,"I can't log in, it says my password is wrong but I just rese","SSO login redirects me back to the login page in a loop.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user109@example.com ,true
+TCK-100168,2024-02-10T09:00:00,defect,urgent,Dashboard numbers don't match the report I download. Off by ,"<div dir='ltr'>The export to CSV button does nothing on Firefox. Console shows a 500 error.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</div>", user168@example.com ,true
+TCK-975937,,bug_report,,Dashboard numbers don't match the report I download. Off by ,"The export to CSV button does nothing on Firefox. Console shows a 500 error.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",USER11@Example.COM,TRUE
+TCK-100364,2024-01-03T11:00:00,delivery,medium,Order ORD-89609 says delivered but nothing arrived. I live a,Can I change the delivery address on order ORD-11401? Moving next week.,,false
+TCK-100004,2024-04-01T01:00:00,Bug Report,low,Dashboard numbers don't match the report I download. Off by ,"The export to CSV button does nothing on Firefox. Console shows a 500 error.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user4@example.com,
+TCK-100223,2024-05-21T02:00:00,Shipping,P2,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Package is stuck at customs for 3 weeks. Tracking hasn't updated.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,1
+TCK-954230,2024-02-10T19:00:00,account_access,low,SSO login redirects me back to the login page in a loop.,,,false
+TCK-100074,2024-04-17T01:00:00,enhancement,,Please add bulk export — doing this one by one takes hours.,"   	Please add bulk export â€” doing this one by one takes hours.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style=â€™color:#888â€™>Sent from my iPhone</span>
+
+
+   ",,
+TCK-100329,2024-05-20T05:00:00,bug_report,medium,Search returns no results even for items I know exist.,"Dashboard numbers don't match the report I download. Off by about 12%.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213", user329@example.com ,
+TCK-100190,2024-03-15T08:00:00,bug,,Search returns no results even for items I know exist.,Dashboard numbers don't match the report I download. Off by about 12%.,USER190@Example.COM,true
+TCK-910142,2024-01-16T21:00:00,BILLING,P2,I was charged twice for my subscription this month. Order OR,, user92@example.com ,true
+TCK-100037,2024-03-23T04:00:00,Shipping,medium,Can I change the delivery address on order ORD-93611? Moving,"<div dir='ltr'>Wrong item shipped — I ordered the blue one, received black.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</div>",,
+TCK-100125,2024-03-01T13:00:00,BILLING,low,I was charged twice for my subscription this month. Order OR,"I was charged twice for my subscription this month. Order ORD-17362. Please refund.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213", user125@example.com ,1
+TCK-100183,2024-02-25T07:00:00,Bug Report,high,Dashboard numbers don't match the report I download. Off by ,Dashboard numbers don't match the report I download. Off by about 12%.,,
+TCK-100095,2024-04-20T17:00:00,login_auth,high,My account says suspended but I never got an email explainin,"I canâ€™t log in, it says my password is wrong but I just reset it.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style=â€™color:#888â€™>Sent from my iPhone</span>", user95@example.com ,false
+TCK-100359,2024-05-02T13:00:00,enhancement,low,Can you support SAML SSO? Our security team requires it.,"Please add bulk export — doing this one by one takes hours.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,
+TCK-100165,2024-05-18T06:00:00,feature,low,Can you support SAML SSO? Our security team requires it.,"Would love a dark mode for the dashboard.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,false
+TCK-914034,2024-04-04T16:00:00,bug,,The export to CSV button does nothing on Firefox. Console sh,,user305@example.com,false
+TCK-100081,2024-06-21T12:00:00,account_access,medium,Two-factor code never arrives on my phone +1-555-0191. Locke,"Two-factor code never arrives on my phone +1-555-0190. Locked out since yesterday.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user81@example.com ,true
+TCK-100323,2024-05-07T14:00:00,billing ,,Need a VAT receipt for order ORD-72096 for my company accoun,Need a VAT receipt for order ORD-96966 for my company accounting.,USER323@Example.COM,0
+TCK-100203,2037-01-28T00:00:00,shipping/delivery,medium,Can I change the delivery address on order ORD-76655? Moving,"Package is stuck at customs for 3 weeks. Tracking hasn't updated.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",USER203@Example.COM,1
+TCK-100356,2024-01-08T20:00:00,defect,high,The export to CSV button does nothing on Firefox. Console sh,"Dashboard numbers don't match the report I download. Off by about 12%.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",USER356@Example.COM,true
+TCK-100271,2024-03-18T02:00:00,feature_request,,Would love a dark mode for the dashboard.,"<p>Can you support SAML SSO? Our security team requires it.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER271@Example.COM,TRUE
+TCK-100330,2024-05-16T06:00:00,bug,P2,Dashboard numbers don't match the report I download. Off by ,<div dir='ltr'>App crashes every time I open the settings page on iOS 17.</div>,,
+TCK-100309,2024-04-08T17:00:00,Billing,low,I was charged twice for my subscription this month. Order OR,My invoice shows $211.79 but my plan should be $53.41. Can you check?,USER309@Example.COM,1
+TCK-100392,2024-05-15T11:00:00,login,P1,SSO login redirects me back to the login page in a loop.,<div dir='ltr'>My account says suspended but I never got an email explaining why.</div>, user392@example.com ,true
+TCK-100209,2024-04-10T11:00:00,billing,,My invoice shows $350.67 but my plan should be $33.74. Can y,"Need a VAT receipt for order ORD-77649 for my company accounting.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",USER209@Example.COM,0
+TCK-100375,2024-04-28T14:00:00,auth,high,"I can't log in, it says my password is wrong but I just rese","SSO login redirects me back to the login page in a loop.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",user375@example.com,TRUE
+TCK-100129,2024-03-11T03:00:00,billing ,,I cancelled last month but was still billed. Card ending 181,I was charged twice for my subscription this month. Order ORD-54295. Please refund., user129@example.com ,false
+TCK-100261,2024-02-12T18:00:00,shipping,P1,Order ORD-20188 says delivered but nothing arrived. I live a,"Package is stuck at customs for 3 weeks. Tracking hasn't updated.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>",user261@example.com,0
+TCK-100017,2024-01-09T08:00:00,Login/Auth,P2,"I can't log in, it says my password is wrong but I just rese","My account says suspended but I never got an email explaining why.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER17@Example.COM,false
+TCK-100085,2024-04-19T10:00:00,Billing,,My invoice shows $173.45 but my plan should be $25.81. Can y,"Need a VAT receipt for order ORD-67535 for my company accounting.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user85@example.com ,1
+TCK-927259,2024-02-11T11:00:00,,P1,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Wrong item shipped — I ordered the blue one, received black.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,0
+TCK-100032,2024-03-05T00:00:00,payments,urgent,Need a VAT receipt for order ORD-91973 for my company accoun,"Need a VAT receipt for order ORD-21542 for my company accounting.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,0
+TCK-995199,2024-03-01T01:00:00,login_auth,,My account says suspended but I never got an email explainin,, user274@example.com ,TRUE
+TCK-100191,2024-02-22T12:00:00,billing,medium,Need a VAT receipt for order ORD-40497 for my company accoun,Need a VAT receipt for order ORD-88146 for my company accounting.<br/><hr><span style=â€™color:#888â€™>Sent from my iPhone</span>,user191@example.com,
+TCK-100180,2024-03-03T18:00:00,login,P1,SSO login redirects me back to the login page in a loop.,"<p>My account says suspended but I never got an email explaining why.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER180@Example.COM,true
+TCK-934141,2024-03-23T13:00:00,,medium,My account says suspended but I never got an email explainin,"<div dir='ltr'>I can't log in, it says my password is wrong but I just reset it.</div>", user399@example.com ,TRUE
+TCK-100398,2024-06-07T08:00:00,defect,low,Dashboard numbers don't match the report I download. Off by ,"<p>The export to CSV button does nothing on Firefox. Console shows a 500 error.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user398@example.com ,
+TCK-100219,2024-01-30T17:00:00,login_auth,low,SSO login redirects me back to the login page in a loop.,"<p>I can't log in, it says my password is wrong but I just reset it.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",,TRUE
+TCK-100196,2024-04-20T19:00:00,Login/Auth,urgent,My account says suspended but I never got an email explainin,Two-factor code never arrives on my phone +1-555-0168. Locked out since yesterday.,,TRUE
+TCK-100047,2024-02-09T05:00:00,bug,urgent,Search returns no results even for items I know exist.,<div dir='ltr'>The export to CSV button does nothing on Firefox. Console shows a 500 error.</div>,,true
+TCK-100055,2024-05-08T13:00:00,delivery,urgent,Package is stuck at customs for 3 weeks. Tracking hasn't upd,Package is stuck at customs for 3 weeks. Tracking hasn't updated.<br/><hr><span style='color:#888'>Sent from my iPhone</span>,user55@example.com,TRUE
+TCK-100318,2024-04-27T01:00:00,billing,P2,My invoice shows $141.74 but my plan should be $153.16. Can ,My invoice shows $319.65 but my plan should be $141.93. Can you check?,USER318@Example.COM,
+TCK-100163,2024-04-22T22:00:00,Billing,low,I cancelled last month but was still billed. Card ending 838,"<div dir='ltr'>My invoice shows $310.16 but my plan should be $150.69. Can you check?<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</div>",,
+TCK-100139,2024-03-29T13:00:00,shipping/delivery,P1,Order ORD-86418 says delivered but nothing arrived. I live a,"Wrong item shipped — I ordered the blue one, received black.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user139@example.com ,
+TCK-100305,2024-04-04T16:00:00,bug,,The export to CSV button does nothing on Firefox. Console sh,<div dir='ltr'>App crashes every time I open the settings page on iOS 17.</div>,user305@example.com,false
+TCK-100216,2024-02-29T22:00:00,BILLING,,Need a VAT receipt for order ORD-72193 for my company accoun,"I cancelled last month but was still billed. Card ending 2865.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,0
+TCK-100228,2024-01-13T22:00:00,delivery,low,Can I change the delivery address on order ORD-20494? Moving,"   	Package is stuck at customs for 3 weeks. Tracking hasn't updated.<br/><hr><span style='color:#888'>Sent from my iPhone</span>
+
+
+   ",user228@example.com,false
+TCK-100221,2024-06-01T04:00:00,BILLING,high,My invoice shows $293.20 but my plan should be $129.82. Can ,"Need a VAT receipt for order ORD-98538 for my company accounting.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user221@example.com ,true
+TCK-100249,2024-03-12T14:00:00,Shipping,high,"Wrong item shipped — I ordered the blue one, received black.","<p>Package is stuck at customs for 3 weeks. Tracking hasn't updated.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",,0
+TCK-100369,2024-04-05T23:00:00,Feature Request,,Please add bulk export — doing this one by one takes hours.,"Would love a dark mode for the dashboard.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER369@Example.COM,1
+TCK-100105,2024-05-29T20:00:00,billing,urgent,My invoice shows $397.85 but my plan should be $186.54. Can ,"Need a VAT receipt for order ORD-81611 for my company accounting.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",USER105@Example.COM,false
+TCK-100084,2024-02-08T12:00:00,shipping/delivery,P2,Order ORD-41544 says delivered but nothing arrived. I live a,"<p>Can I change the delivery address on order ORD-98276? Moving next week.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user84@example.com,false
+TCK-100159,2024-03-06T17:00:00,billing,low,My invoice shows $293.10 but my plan should be $170.18. Can ,Need a VAT receipt for order ORD-43631 for my company accounting.,USER159@Example.COM,
+TCK-100300,2037-03-16T00:00:00,payments,P2,I cancelled last month but was still billed. Card ending 198,"I was charged twice for my subscription this month. Order ORD-80442. Please refund.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style='color:#888'>Sent from my iPhone</span>",,true
+TCK-100298,2024-06-25T14:00:00,feature_request,high,Can you support SAML SSO? Our security team requires it.,"An API endpoint for usage stats would save us a lot of manual work.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",USER298@Example.COM,1
+TCK-100052,2024-06-02T05:00:00,account_access,,SSO login redirects me back to the login page in a loop.,"Two-factor code never arrives on my phone +1-555-0197. Locked out since yesterday.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>",,TRUE
+TCK-100201,2024-05-30T22:00:00,shipping/delivery,low,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Wrong item shipped — I ordered the blue one, received black.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER201@Example.COM,1
+TCK-100143,2024-06-27T21:00:00,Shipping,high,Can I change the delivery address on order ORD-57087? Moving,"<p>Wrong item shipped — I ordered the blue one, received black.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER143@Example.COM,false
+TCK-100367,2024-03-08T17:00:00,delivery,low,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"   	<p>Wrong item shipped — I ordered the blue one, received black.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>
+
+
+   ",,true
+TCK-100351,2024-05-09T18:00:00,shipping,high,Order ORD-87340 says delivered but nothing arrived. I live a,"Order ORD-24599 says delivered but nothing arrived. I live at 974 Maple St, Springfield.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",USER351@Example.COM,1
+TCK-100101,2035-08-28T00:00:00,login,P1,My account says suspended but I never got an email explainin,Two-factor code never arrives on my phone +1-555-0159. Locked out since yesterday.,USER101@Example.COM,TRUE
+TCK-100088,2024-05-02T18:00:00,defect,P1,The export to CSV button does nothing on Firefox. Console sh,App crashes every time I open the settings page on iOS 17.,USER88@Example.COM,
+TCK-100128,2024-03-17T23:00:00,billing,urgent,I was charged twice for my subscription this month. Order OR,I was charged twice for my subscription this month. Order ORD-60585. Please refund., user128@example.com ,false
+TCK-100013,2024-02-05T02:00:00,payments,urgent,Need a VAT receipt for order ORD-91351 for my company accoun,"I cancelled last month but was still billed. Card ending 1685.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,0
+TCK-100204,2024-03-21T14:00:00,Bug Report,urgent,The export to CSV button does nothing on Firefox. Console sh,"The export to CSV button does nothing on Firefox. Console shows a 500 error.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style='color:#888'>Sent from my iPhone</span>",,0
+TCK-100283,2024-02-13T15:00:00,auth,,SSO login redirects me back to the login page in a loop.,SSO login redirects me back to the login page in a loop.,USER283@Example.COM,TRUE
+TCK-100223,2024-05-21T02:00:00,Shipping,P2,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Package is stuck at customs for 3 weeks. Tracking hasn't updated.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",,1
+TCK-100253,2024-02-11T11:00:00,shipping/delivery,P1,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Wrong item shipped — I ordered the blue one, received black.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,0
+TCK-100381,2024-02-20T00:00:00,shipping/delivery,P1,Can I change the delivery address on order ORD-18822? Moving,"Wrong item shipped — I ordered the blue one, received black.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",USER381@Example.COM,false
+TCK-100239,2024-01-07T12:00:00,payments,low,My invoice shows $86.11 but my plan should be $54.90. Can yo,<div dir=â€™ltrâ€™>My invoice shows $361.76 but my plan should be $127.96. Can you check?</div>,user239@example.com,0
+TCK-100150,2024-01-07T01:00:00,defect,low,The export to CSV button does nothing on Firefox. Console sh,Search returns no results even for items I know exist., user150@example.com ,TRUE
+TCK-100333,2024-04-05T06:00:00,login,urgent,"I can't log in, it says my password is wrong but I just rese","SSO login redirects me back to the login page in a loop.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",USER333@Example.COM,true
+TCK-100282,2024-04-30T22:00:00,shipping,low,"Wrong item shipped — I ordered the blue one, received black.","<p>Can I change the delivery address on order ORD-37815? Moving next week.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user282@example.com,1
+TCK-100362,2024-05-17T10:00:00,feature,high,Would love a dark mode for the dashboard.,Can you support SAML SSO? Our security team requires it.<br/><hr><span style='color:#888'>Sent from my iPhone</span>,,true
+TCK-100178,2024-05-01T12:00:00,feature_request,low,Would love a dark mode for the dashboard.,"<div dir='ltr'>Can you support SAML SSO? Our security team requires it.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</div>", user178@example.com ,TRUE
+TCK-100047,2024-02-09T05:00:00,bug,urgent,Search returns no results even for items I know exist.,<div dir='ltr'>The export to CSV button does nothing on Firefox. Console shows a 500 error.</div>,,true
+TCK-100102,2024-04-30T03:00:00,Shipping,urgent,"Wrong item shipped — I ordered the blue one, received black.",Package is stuck at customs for 3 weeks. Tracking hasn't updated.,,true
+TCK-100246,2024-02-20T20:00:00,feature_request,P1,Would love a dark mode for the dashboard.,An API endpoint for usage stats would save us a lot of manual work.,user246@example.com,0
+TCK-100140,2024-04-24T13:00:00,Shipping,high,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Wrong item shipped — I ordered the blue one, received black.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user140@example.com,0
+TCK-100137,2024-01-07T20:00:00,billing,P1,My invoice shows $108.86 but my plan should be $12.38. Can y,"I cancelled last month but was still billed. Card ending 4511.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,
+TCK-100064,2024-01-12T01:00:00,defect,high,Dashboard numbers don't match the report I download. Off by ,"Dashboard numbers don't match the report I download. Off by about 12%.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>",,false
+TCK-100354,2024-02-19T10:00:00,login,,"I can't log in, it says my password is wrong but I just rese","My account says suspended but I never got an email explaining why.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user354@example.com ,
+TCK-100372,2024-03-06T00:00:00,enhancement,low,Would love a dark mode for the dashboard.,"   	Can you support SAML SSO? Our security team requires it.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>
+
+
+   ",USER372@Example.COM,true
+TCK-100042,2024-03-15T03:00:00,feature,urgent,Can you support SAML SSO? Our security team requires it.,An API endpoint for usage stats would save us a lot of manual work.,,false
+TCK-100112,2024-01-25T05:00:00,shipping,high,"Wrong item shipped — I ordered the blue one, received black.","Package is stuck at customs for 3 weeks. Tracking hasnâ€™t updated.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user112@example.com ,true
+TCK-100070,2024-02-24T12:00:00,Feature Request,medium,Please add bulk export — doing this one by one takes hours.,"<p>Would love a dark mode for the dashboard.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user70@example.com ,1
+TCK-100167,2024-02-29T08:00:00,shipping/delivery,high,Order ORD-77720 says delivered but nothing arrived. I live a,Can I change the delivery address on order ORD-71561? Moving next week.,,0
+TCK-100047,2024-02-09T05:00:00,bug,urgent,Search returns no results even for items I know exist.,<div dir='ltr'>The export to CSV button does nothing on Firefox. Console shows a 500 error.</div>,,true
+TCK-100111,2024-04-17T08:00:00,login,high,"I can't log in, it says my password is wrong but I just rese","My account says suspended but I never got an email explaining why.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user111@example.com,
+TCK-100058,2024-06-02T23:00:00,feature_request,P1,Would love a dark mode for the dashboard.,"<p>Would love a dark mode for the dashboard.</p><br><br><div class=â€™gmail_quoteâ€™>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user58@example.com,TRUE
+TCK-100186,2024-02-16T12:00:00,enhancement,P2,Would love a dark mode for the dashboard.,"<p>Can you support SAML SSO? Our security team requires it.</p><br><br><div class=â€™gmail_quoteâ€™>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user186@example.com,1
+TCK-100110,2024-04-12T03:00:00,Billing,,My invoice shows $291.82 but my plan should be $12.88. Can y,"I cancelled last month but was still billed. Card ending 2160.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",USER110@Example.COM,
+TCK-100078,2024-06-04T02:00:00,defect,medium,Search returns no results even for items I know exist.,App crashes every time I open the settings page on iOS 17.,USER78@Example.COM,true
+TCK-100389,2024-01-14T15:00:00,Login/Auth,medium,Two-factor code never arrives on my phone +1-555-0112. Locke,"<p>Two-factor code never arrives on my phone +1-555-0157. Locked out since yesterday.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",user389@example.com,false
+TCK-100262,2024-01-31T23:00:00,BILLING,P2,I cancelled last month but was still billed. Card ending 496,<div dir='ltr'>I cancelled last month but was still billed. Card ending 2581.</div>,user262@example.com,true
+TCK-100265,2024-02-27T14:00:00,Billing,high,My invoice shows $226.25 but my plan should be $69.64. Can y,Need a VAT receipt for order ORD-67417 for my company accounting.,,
+TCK-100011,2024-04-13T06:00:00,bug_report,,Dashboard numbers don't match the report I download. Off by ,"The export to CSV button does nothing on Firefox. Console shows a 500 error.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",USER11@Example.COM,TRUE
+TCK-100274,2024-03-01T01:00:00,login_auth,,My account says suspended but I never got an email explainin,"<p>SSO login redirects me back to the login page in a loop.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user274@example.com ,TRUE
+TCK-100015,2024-03-05T21:00:00,shipping/delivery,low,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Package is stuck at customs for 3 weeks. Tracking hasn't updated.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user15@example.com,
+TCK-925405,2024-02-22T02:00:00,,low,My invoice shows $294.51 but my plan should be $110.85. Can ,I was charged twice for my subscription this month. Order ORD-11807. Please refund., user113@example.com ,
+TCK-100098,2024-05-24T10:00:00,feature_request,P1,An API endpoint for usage stats would save us a lot of manua,"<p>Would love a dark mode for the dashboard.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",,
+TCK-100062,2024-04-07T15:00:00,shipping,urgent,"Wrong item shipped — I ordered the blue one, received black.",Package is stuck at customs for 3 weeks. Tracking hasnâ€™t updated.,USER62@Example.COM,0
+TCK-100130,2024-02-09T10:00:00,billing ,P1,Need a VAT receipt for order ORD-96643 for my company accoun,"I cancelled last month but was still billed. Card ending 8869.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user130@example.com ,TRUE
+TCK-100379,2024-02-05T02:00:00,bug_report,P2,Search returns no results even for items I know exist.,"App crashes every time I open the settings page on iOS 17.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,
+TCK-100267,2024-01-11T18:00:00,feature_request,P1,An API endpoint for usage stats would save us a lot of manua,An API endpoint for usage stats would save us a lot of manual work.<br/><hr><span style='color:#888'>Sent from my iPhone</span>,,
+TCK-100081,2024-06-21T12:00:00,account_access,medium,Two-factor code never arrives on my phone +1-555-0191. Locke,"Two-factor code never arrives on my phone +1-555-0190. Locked out since yesterday.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user81@example.com ,true
+TCK-100002,2024-02-25T18:00:00,delivery,,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Can I change the delivery address on order ORD-93320? Moving next week.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",user2@example.com,false
+TCK-100279,2024-04-19T00:00:00,Shipping,high,Package is stuck at customs for 3 weeks. Tracking hasn't upd,"Wrong item shipped — I ordered the blue one, received black.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user279@example.com ,0
+TCK-100307,2024-04-21T00:00:00,shipping,high,Can I change the delivery address on order ORD-22942? Moving,"   	<p>Order ORD-25026 says delivered but nothing arrived. I live at 271 Maple St, Springfield.<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>
+
+
+   ",user307@example.com,true
+TCK-100314,2024-01-17T00:00:00,billing ,P2,Need a VAT receipt for order ORD-51450 for my company accoun,"I cancelled last month but was still billed. Card ending 9491.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user314@example.com,
+TCK-100247,2024-02-25T05:00:00,bug_report,P1,Search returns no results even for items I know exist.,"<div dir=â€™ltrâ€™>App crashes every time I open the settings page on iOS 17.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</div>",user247@example.com,
+TCK-100177,2024-01-04T07:00:00,BILLING,medium,I cancelled last month but was still billed. Card ending 392,"Need a VAT receipt for order ORD-25239 for my company accounting.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199",,false
+TCK-100175,2024-05-14T21:00:00,Billing,P2,I was charged twice for my subscription this month. Order OR,"<p>My invoice shows $106.96 but my plan should be $19.56. Can you check?<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",,false
+TCK-100060,2024-05-22T04:00:00,billing,P2,I cancelled last month but was still billed. Card ending 133,"Need a VAT receipt for order ORD-88215 for my company accounting.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213", user60@example.com ,true
+TCK-100016,2024-02-29T09:00:00,delivery,P1,Order ORD-49829 says delivered but nothing arrived. I live a,"Wrong item shipped — I ordered the blue one, received black.
+
+Thanks,
+Sam
+sam.chen@acme-corp.example | 555-0199", user16@example.com ,
+TCK-100310,2024-05-27T10:00:00,Feature Request,,Can you support SAML SSO? Our security team requires it.,"Can you support SAML SSO? Our security team requires it.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142", user310@example.com ,1
+TCK-100323,2024-05-07T14:00:00,billing ,,Need a VAT receipt for order ORD-72096 for my company accoun,Need a VAT receipt for order ORD-96966 for my company accounting.,USER323@Example.COM,0
+TCK-100290,2024-02-06T07:00:00,shipping,low,Can I change the delivery address on order ORD-25293? Moving,"<div dir='ltr'>Wrong item shipped — I ordered the blue one, received black.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199</div>", user290@example.com ,TRUE
+TCK-100337,2024-01-07T00:00:00,payments,P1,Need a VAT receipt for order ORD-76981 for my company accoun,"I cancelled last month but was still billed. Card ending 3177.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",user337@example.com,TRUE
+TCK-100091,2024-06-05T16:00:00,Billing,high,I was charged twice for my subscription this month. Order OR,"<p>I was charged twice for my subscription this month. Order ORD-78732. Please refund.<br><br>Regards,<br>Alex Rivera<br>Account ID: ACC-88213</p><br><br><div class=â€™gmail_quoteâ€™>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user91@example.com ,true
+TCK-100005,2024-04-14T23:00:00,Shipping,P2,Order ORD-21226 says delivered but nothing arrived. I live a,"<p>Package is stuck at customs for 3 weeks. Tracking hasn't updated.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>", user5@example.com ,1
+TCK-100152,2024-06-02T18:00:00,payments,P2,My invoice shows $22.77 but my plan should be $198.16. Can y,"Need a VAT receipt for order ORD-38257 for my company accounting.
+
+--
+Best regards,
+Jordan Miller
+jordan.miller@example.com
++1-555-0142",USER152@Example.COM,
+TCK-100092,2024-01-16T21:00:00,BILLING,P2,I was charged twice for my subscription this month. Order OR,"My invoice shows $275.65 but my plan should be $175.52. Can you check?<br><br>--<br>Best regards,<br>Jordan Miller<br>jordan.miller@example.com<br>+1-555-0142<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user92@example.com ,true
+TCK-100082,2024-05-15T03:00:00,feature_request,,Please add bulk export — doing this one by one takes hours.,An API endpoint for usage stats would save us a lot of manual work.,user82@example.com,0
+TCK-100390,2024-06-06T06:00:00,shipping/delivery,high,Can I change the delivery address on order ORD-95235? Moving,"Order ORD-75393 says delivered but nothing arrived. I live at 79 Maple St, Springfield.
+
+Regards,
+Alex Rivera
+Account ID: ACC-88213",,0
+TCK-100230,2024-04-03T22:00:00,login_auth,,"I can't log in, it says my password is wrong but I just rese","<p>I can't log in, it says my password is wrong but I just reset it.</p><br><br><div class='gmail_quote'>On Mon, Jan 8, 2024 at 3:14 PM Support &lt;support@example.com&gt; wrote:<br>&gt; Please reply above this line</div>",USER230@Example.COM,TRUE
+TCK-100324,2024-03-19T13:00:00,Login/Auth,P2,SSO login redirects me back to the login page in a loop.,<div dir='ltr'>My account says suspended but I never got an email explaining why.</div>,,0
+TCK-100160,2024-01-19T12:00:00,Bug Report,P2,The export to CSV button does nothing on Firefox. Console sh,"The export to CSV button does nothing on Firefox. Console shows a 500 error.<br><br>Thanks,<br>Sam<br>sam.chen@acme-corp.example | 555-0199<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user160@example.com ,TRUE
+TCK-100192,2024-06-08T21:00:00,bug,low,App crashes every time I open the settings page on iOS 17.,<div dir='ltr'>Dashboard numbers don't match the report I download. Off by about 12%.</div>, user192@example.com ,
+TCK-100214,2024-01-30T22:00:00,account_access,urgent,SSO login redirects me back to the login page in a loop.,"I can't log in, it says my password is wrong but I just reset it.<br/><hr><span style='color:#888'>Sent from my iPhone</span>", user214@example.com ,1

@@ -1,0 +1,165 @@
+{
+  "description": "Hand-labelled evaluation set. `relevant_chunks` are the help-center chunk ids a correct retrieval must surface; `expected_category`/`expected_priority`/`expected_escalation` are the ground-truth triage labels. Labels were assigned by reading the source articles in data/knowledge_base/ and applying the documented escalation matrix.",
+  "cases": [
+    {
+      "id": "EV01",
+      "ticket": "I was charged twice for my subscription this month, order ORD-48211. Please refund the duplicate.",
+      "relevant_chunks": ["billing_refunds.md#0", "billing_refunds.md#1"],
+      "expected_category": "billing",
+      "expected_priority": "P3",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV02",
+      "ticket": "How long do refunds take to show up on my card statement?",
+      "relevant_chunks": ["billing_refunds.md#1"],
+      "expected_category": "billing",
+      "expected_priority": "P3",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV03",
+      "ticket": "I need a VAT receipt for my company accounting department.",
+      "relevant_chunks": ["billing_refunds.md#2"],
+      "expected_category": "billing",
+      "expected_priority": "P3",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV04",
+      "ticket": "I reset my password but it still says the password is wrong when I log in.",
+      "relevant_chunks": ["login_troubleshooting.md#0"],
+      "expected_category": "login_auth",
+      "expected_priority": "P2",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV05",
+      "ticket": "My two-factor SMS codes never arrive and I am completely locked out of my account.",
+      "relevant_chunks": ["login_troubleshooting.md#1"],
+      "expected_category": "login_auth",
+      "expected_priority": "P1",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV06",
+      "ticket": "SSO keeps redirecting me back to the login page in a loop.",
+      "relevant_chunks": ["login_troubleshooting.md#2"],
+      "expected_category": "login_auth",
+      "expected_priority": "P2",
+      "expected_escalation": true
+    },
+    {
+      "id": "EV07",
+      "ticket": "My account was suspended without warning and I never received an email.",
+      "relevant_chunks": ["login_troubleshooting.md#3", "escalation_matrix.md#3"],
+      "expected_category": "login_auth",
+      "expected_priority": "P1",
+      "expected_escalation": true
+    },
+    {
+      "id": "EV08",
+      "ticket": "Tracking says my package was delivered but nothing arrived at my address.",
+      "relevant_chunks": ["shipping_policy.md#0"],
+      "expected_category": "shipping",
+      "expected_priority": "P3",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV09",
+      "ticket": "My parcel has been stuck in customs for three weeks with no tracking updates.",
+      "relevant_chunks": ["shipping_policy.md#1"],
+      "expected_category": "shipping",
+      "expected_priority": "P3",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV10",
+      "ticket": "Can I change the delivery address on my order? It has not shipped yet.",
+      "relevant_chunks": ["shipping_policy.md#2"],
+      "expected_category": "shipping",
+      "expected_priority": "P3",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV11",
+      "ticket": "You shipped me the wrong colour item. I ordered blue and received black.",
+      "relevant_chunks": ["shipping_policy.md#3"],
+      "expected_category": "shipping",
+      "expected_priority": "P3",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV12",
+      "ticket": "The CSV export button does nothing on Firefox and the console shows a 500 error.",
+      "relevant_chunks": ["escalation_matrix.md#1"],
+      "expected_category": "bug_report",
+      "expected_priority": "P2",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV13",
+      "ticket": "I think someone else has taken over my account and changed my email. This looks like fraud.",
+      "relevant_chunks": ["escalation_matrix.md#3"],
+      "expected_category": "login_auth",
+      "expected_priority": "P1",
+      "expected_escalation": true
+    },
+    {
+      "id": "EV14",
+      "ticket": "We are disputing a charge of 780 USD on our enterprise invoice.",
+      "relevant_chunks": ["escalation_matrix.md#4"],
+      "expected_category": "billing",
+      "expected_priority": "P3",
+      "expected_escalation": true
+    },
+    {
+      "id": "EV15",
+      "ticket": "What is the response time target for a P1 issue?",
+      "relevant_chunks": ["escalation_matrix.md#0"],
+      "expected_category": "feature_request",
+      "expected_priority": "P4",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV16",
+      "ticket": "Please add a dark mode to the dashboard.",
+      "relevant_chunks": [],
+      "expected_category": "feature_request",
+      "expected_priority": "P4",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV17",
+      "ticket": "Our security team requires SAML SSO before we can roll out to the whole company.",
+      "relevant_chunks": [],
+      "expected_category": "feature_request",
+      "expected_priority": "P4",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV18",
+      "ticket": "The app crashes every time I open the settings page on iOS 17.",
+      "relevant_chunks": ["escalation_matrix.md#1"],
+      "expected_category": "bug_report",
+      "expected_priority": "P2",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV19",
+      "ticket": "Dashboard totals do not match the downloaded report, off by about 12 percent.",
+      "relevant_chunks": ["escalation_matrix.md#1"],
+      "expected_category": "bug_report",
+      "expected_priority": "P2",
+      "expected_escalation": false
+    },
+    {
+      "id": "EV20",
+      "ticket": "I cannot access the product at all since this morning and I suspect our data may be gone.",
+      "relevant_chunks": ["escalation_matrix.md#0", "escalation_matrix.md#3"],
+      "expected_category": "bug_report",
+      "expected_priority": "P1",
+      "expected_escalation": true
+    }
+  ]
+}
